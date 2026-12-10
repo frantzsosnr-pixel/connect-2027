@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="C.O.N.N.E.C.T, calendrier et activités communautaires 2027.">
+  <title>C.O.N.N.E.C.T | 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="C.O.N.N.E.C.T, accueil">
+      <span class="brand-mark">C</span>
+      <span><strong>C.O.N.N.E.C.T</strong><small>Ensemble, bâtissons des ponts durables</small></span>
+      <img src="logo.png" alt="Logo CONNECT" class="logo-connect">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">☰</button>
+    <nav id="mainNav">
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#activites">Activités</a>
+      <a href="#calendrier">Calendrier 2027</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#administration">Gestion</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-content">
+        <span class="eyebrow">PROGRAMME COMMUNAUTAIRE · 2027</span>
+        <h1>Créer des liens.<br><span>Construire ensemble.</span></h1>
+        <p>C.O.N.N.E.C.T rassemble les jeunes et les adultes autour d’activités qui encouragent la participation, la solidarité et le développement personnel.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#calendrier">Voir le calendrier</a>
+          <a class="btn btn-light" href="#apropos">Découvrir le projet</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Illustration de personnes réunies">
+        <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+        <div class="art-card">
+          <span class="art-icon">🤝</span>
+          <strong>Ensemble</strong>
+          <small>Nous avançons plus loin</small>
+        </div>
+        <div class="art-tag">C.O.N.N.E.C.T · 2027</div>
+      </div>
+    </section>
+
+    <section class="section intro-grid" id="apropos">
+      <div>
+        <span class="eyebrow">QUI SOMMES-NOUS ?</span>
+        <h2>À propos de C.O.N.N.E.C.T</h2>
+      </div>
+      <div>
+        <p>C.O.N.N.E.C.T est un projet communautaire qui vise à renforcer les relations entre les personnes grâce à des activités de partage, de détente, de collaboration et de croissance sociale et personnelle.</p>
+        <p class="acronym"><b>C</b>réer · <b>O</b>rganiser · <b>N</b>ourrir · <b>N</b>ouer · <b>E</b>changer · <b>C</b>ollaborer · <b>T</b>ous Ensemble</p>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="activites">
+      <div class="section-heading">
+        <div><span class="eyebrow">PARTICIPER ET GRANDIR</span><h2>Nos activités</h2></div>
+        <p>Des moments pour apprendre, jouer, échanger et créer des liens.</p>
+      </div>
+      <div class="activity-grid">
+        <article class="activity-card"><span class="activity-icon green">⚽</span><h3>Sport</h3><p>Football, rencontres sportives et mini-compétitions.</p></article>
+        <article class="activity-card"><span class="activity-icon orange">🧩</span><h3>Culture et loisirs</h3><p>Quiz Time, jeux de société, domino et cartes.</p></article>
+        <article class="activity-card"><span class="activity-icon blue">🌱</span><h3>Développement</h3><p>Échanges, débats et activités de développement personnel.</p></article>
+        <article class="activity-card"><span class="activity-icon purple">🤝</span><h3>Communauté</h3><p>Activités de partage, de collaboration et de solidarité.</p></article>
+      </div>
+    </section>
+
+    <section class="section calendar-section" id="calendrier">
+      <div class="section-heading">
+        <div><span class="eyebrow">PLANIFIER ENSEMBLE</span><h2>Calendrier 2027</h2></div>
+        <p>Choisissez une date pour consulter les activités prévues.</p>
+      </div>
+      <div class="calendar-layout">
+        <div class="calendar-panel">
+          <div class="calendar-toolbar">
+            <div><h3 id="monthTitle">Janvier 2027</h3><small>Programme annuel C.O.N.N.E.C.T</small></div>
+            <div class="calendar-nav">
+              <button id="prevMonth" aria-label="Mois précédent">‹</button>
+              <button id="todayBtn">Aujourd’hui</button>
+              <button id="nextMonth" aria-label="Mois suivant">›</button>
+            </div>
+          </div>
+          <div class="calendar-grid" id="calendarGrid"></div>
+        </div>
+        <aside class="event-panel">
+          <span class="eyebrow">PROGRAMME DU JOUR</span>
+          <h3 id="selectedDateTitle">Sélectionnez une date</h3>
+          <div id="selectedEvents" class="selected-events"><p class="empty-state">Les détails des activités apparaîtront ici.</p></div>
+          <div class="legend">
+            <span><i class="dot sport"></i> Sport</span>
+            <span><i class="dot culture"></i> Culture et loisirs</span>
+            <span><i class="dot community"></i> Communauté</span>
+            <span><i class="dot formation"></i> Formation</span>
+            <span><i class="dot formation"></i> Reunion</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="equipe">
+      <div class="section-heading">
+        <div><span class="eyebrow">NOTRE COMITÉ</span><h2>Une équipe, un objectif</h2></div>
+        <p>Quatre responsabilités complémentaires pour organiser le projet.</p>
+      </div>
+      <div class="team-grid">
+        <article class="team-card"><div class="avatar">FL</div><h3>Frantzso LERICHE</h3><span>Coordonnateur général</span><p>Coordination générale, réunions et suivi des décisions.</p></article>
+        <article class="team-card"><div class="avatar">RP</div><h3>Redjina PETIT-HOMME</h3><span>Responsable administrative</span><p>Documents, comptes rendus, archives et suivi administratif.</p></article>
+        <article class="team-card"><div class="avatar">LD</div><h3>Louimène DESULME</h3><span>Responsable planification et organisation</span><p>Calendrier, préparation des activités et identification des besoins.</p></article>
+        <article class="team-card"><div class="avatar">KJ</div><h3>Kesnick JADORT</h3><span>Responsable communication et animation</span><p>Informations, mobilisation des participants et animation.</p></article>
+      </div>
+    </section>
+
+
+    <section class="section admin-section" id="administration">
+      <div class="section-heading">
+        <div><span class="eyebrow">OUTIL DU COMITÉ</span><h2>Gestion des activités</h2></div>
+        <p>Ajoutez une activité au calendrier depuis ce formulaire. Les données restent sur cet appareil.</p>
+      </div>
+      <form id="eventForm" class="event-form">
+        <label>Nom de l’activité<input name="title" required maxlength="80" placeholder="Ex. : Quiz Time"></label>
+        <label>Date<input name="date" type="date" min="2027-01-01" max="2027-12-31" required></label>
+        <label>Heure<input name="time" type="time"></label>
+        <label>Lieu<input name="place" required maxlength="100" placeholder="Ex. : Espace des Filles"></label>
+        <label>Catégorie<select name="category" required><option value="sport">Sport</option><option value="culture">Culture et loisirs</option><option value="community">Communauté</option><option value="formation">Formation</option><option value="Reunion">Reunion</option></select></label>
+        <label class="full-field">Description<textarea name="description" rows="3" maxlength="300" placeholder="Présentez brièvement l’activité."></textarea></label>
+        <button class="btn btn-primary" type="submit">Ajouter au calendrier</button>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+      <div class="admin-list-wrap">
+        <h3>Activités enregistrées sur cet appareil</h3>
+        <div id="adminEventList" class="admin-event-list"><p class="empty-state">Aucune activité enregistrée.</p></div>
+      </div>
+      <p class="admin-notice"><strong>À savoir :</strong> cette version est une première version locale. Elle ne possède pas encore de connexion sécurisée ni de base de données partagée. Les activités ajoutées ici ne seront pas visibles automatiquement sur les autres téléphones ou ordinateurs.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div><span class="eyebrow">RESTONS EN CONTACT</span><h2>Vous souhaitez participer ?</h2><p>Écrivez à l’équipe C.O.N.N.E.C.T pour obtenir des informations sur les activités.</p></div>
+      <a class="btn btn-primary" href="frantzsosnr@gmail.com?subject=Informations%20C.O.N.N.E.C.T">Contacter le comité</a>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#accueil">C.O.N.N.E.C.T</a><p>Créer · Organiser · Nourrir · Nouer · Échanger · Collaborer · Tous Ensemble</p><small>© 2027 C.O.N.N.E.C.T. Tous droits réservés.</small></footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
